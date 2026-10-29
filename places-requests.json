@@ -1,0 +1,1108 @@
+[
+  {
+    "day": "2026-09-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 8
+  },
+  {
+    "day": "2026-09-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 4
+  },
+  {
+    "day": "2026-09-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 170
+  },
+  {
+    "day": "2026-09-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 7
+  },
+  {
+    "day": "2026-09-16",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 20
+  },
+  {
+    "day": "2026-09-16",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 4
+  },
+  {
+    "day": "2026-09-16",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 186
+  },
+  {
+    "day": "2026-09-16",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 35
+  },
+  {
+    "day": "2026-09-17",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 2
+  },
+  {
+    "day": "2026-09-18",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 6
+  },
+  {
+    "day": "2026-09-18",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 4
+  },
+  {
+    "day": "2026-09-18",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 27
+  },
+  {
+    "day": "2026-09-18",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 25
+  },
+  {
+    "day": "2026-09-19",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 10
+  },
+  {
+    "day": "2026-09-19",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 5
+  },
+  {
+    "day": "2026-09-19",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 392
+  },
+  {
+    "day": "2026-09-19",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 15
+  },
+  {
+    "day": "2026-09-20",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 7
+  },
+  {
+    "day": "2026-09-20",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 4
+  },
+  {
+    "day": "2026-09-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 4
+  },
+  {
+    "day": "2026-09-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 5
+  },
+  {
+    "day": "2026-09-22",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 17
+  },
+  {
+    "day": "2026-09-22",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 13
+  },
+  {
+    "day": "2026-09-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 15
+  },
+  {
+    "day": "2026-09-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 15
+  },
+  {
+    "day": "2026-09-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 448
+  },
+  {
+    "day": "2026-09-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 9
+  },
+  {
+    "day": "2026-09-24",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 25
+  },
+  {
+    "day": "2026-09-24",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 11
+  },
+  {
+    "day": "2026-09-24",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 316
+  },
+  {
+    "day": "2026-09-24",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 16
+  },
+  {
+    "day": "2026-09-25",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 13
+  },
+  {
+    "day": "2026-09-25",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 10
+  },
+  {
+    "day": "2026-09-25",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 769
+  },
+  {
+    "day": "2026-09-25",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 33
+  },
+  {
+    "day": "2026-09-26",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 11
+  },
+  {
+    "day": "2026-09-26",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 6
+  },
+  {
+    "day": "2026-09-26",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 299
+  },
+  {
+    "day": "2026-09-26",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 137
+  },
+  {
+    "day": "2026-09-27",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 21
+  },
+  {
+    "day": "2026-09-27",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 6
+  },
+  {
+    "day": "2026-09-28",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 6
+  },
+  {
+    "day": "2026-09-28",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 7
+  },
+  {
+    "day": "2026-09-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 19
+  },
+  {
+    "day": "2026-09-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 9
+  },
+  {
+    "day": "2026-09-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 518
+  },
+  {
+    "day": "2026-09-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 11
+  },
+  {
+    "day": "2026-09-30",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 25
+  },
+  {
+    "day": "2026-09-30",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 13
+  },
+  {
+    "day": "2026-09-30",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 860
+  },
+  {
+    "day": "2026-09-30",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 3
+  },
+  {
+    "day": "2026-10-01",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 18
+  },
+  {
+    "day": "2026-10-01",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 18
+  },
+  {
+    "day": "2026-10-02",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 20
+  },
+  {
+    "day": "2026-10-02",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 11
+  },
+  {
+    "day": "2026-10-03",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 7
+  },
+  {
+    "day": "2026-10-03",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 3
+  },
+  {
+    "day": "2026-10-04",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 3
+  },
+  {
+    "day": "2026-10-06",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 4
+  },
+  {
+    "day": "2026-10-06",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 2
+  },
+  {
+    "day": "2026-10-06",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 1451
+  },
+  {
+    "day": "2026-10-06",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 38
+  },
+  {
+    "day": "2026-10-07",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 54
+  },
+  {
+    "day": "2026-10-07",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 32
+  },
+  {
+    "day": "2026-10-07",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 108
+  },
+  {
+    "day": "2026-10-07",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 47
+  },
+  {
+    "day": "2026-10-08",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 48
+  },
+  {
+    "day": "2026-10-08",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 32
+  },
+  {
+    "day": "2026-10-09",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 22
+  },
+  {
+    "day": "2026-10-09",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 3
+  },
+  {
+    "day": "2026-10-09",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 92
+  },
+  {
+    "day": "2026-10-09",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 9
+  },
+  {
+    "day": "2026-10-10",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 11
+  },
+  {
+    "day": "2026-10-10",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 7
+  },
+  {
+    "day": "2026-10-10",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 246
+  },
+  {
+    "day": "2026-10-10",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 35
+  },
+  {
+    "day": "2026-10-11",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 7
+  },
+  {
+    "day": "2026-10-11",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.AutocompletePlaces",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPhotoMedia",
+    "response_code": "400",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchText",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Autocomplete.Http",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.NearbySearch.Http",
+    "response_code": "200",
+    "count": 2
+  },
+  {
+    "day": "2026-10-13",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-14",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 3
+  },
+  {
+    "day": "2026-10-14",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 1
+  },
+  {
+    "day": "2026-10-14",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 55
+  },
+  {
+    "day": "2026-10-14",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 2
+  },
+  {
+    "day": "2026-10-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 40
+  },
+  {
+    "day": "2026-10-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 49
+  },
+  {
+    "day": "2026-10-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 1995
+  },
+  {
+    "day": "2026-10-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 101
+  },
+  {
+    "day": "2026-10-15",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "500",
+    "count": 1
+  },
+  {
+    "day": "2026-10-16",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 28
+  },
+  {
+    "day": "2026-10-16",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 15
+  },
+  {
+    "day": "2026-10-16",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 12
+  },
+  {
+    "day": "2026-10-16",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 13
+  },
+  {
+    "day": "2026-10-17",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 117
+  },
+  {
+    "day": "2026-10-17",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 88
+  },
+  {
+    "day": "2026-10-17",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 2
+  },
+  {
+    "day": "2026-10-17",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 2
+  },
+  {
+    "day": "2026-10-17",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 1174
+  },
+  {
+    "day": "2026-10-17",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 134
+  },
+  {
+    "day": "2026-10-18",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 59
+  },
+  {
+    "day": "2026-10-18",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 41
+  },
+  {
+    "day": "2026-10-19",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 120
+  },
+  {
+    "day": "2026-10-19",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 83
+  },
+  {
+    "day": "2026-10-20",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 118
+  },
+  {
+    "day": "2026-10-20",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 77
+  },
+  {
+    "day": "2026-10-20",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 6
+  },
+  {
+    "day": "2026-10-20",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 7
+  },
+  {
+    "day": "2026-10-20",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 102
+  },
+  {
+    "day": "2026-10-20",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 14
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 117
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 73
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 1
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 2
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 201
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 145
+  },
+  {
+    "day": "2026-10-21",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "504",
+    "count": 1
+  },
+  {
+    "day": "2026-10-22",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 103
+  },
+  {
+    "day": "2026-10-22",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 60
+  },
+  {
+    "day": "2026-10-22",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 19
+  },
+  {
+    "day": "2026-10-22",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 14
+  },
+  {
+    "day": "2026-10-22",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 1410
+  },
+  {
+    "day": "2026-10-22",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 83
+  },
+  {
+    "day": "2026-10-23",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 106
+  },
+  {
+    "day": "2026-10-23",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 62
+  },
+  {
+    "day": "2026-10-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 4
+  },
+  {
+    "day": "2026-10-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 321
+  },
+  {
+    "day": "2026-10-23",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 6
+  },
+  {
+    "day": "2026-10-24",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 104
+  },
+  {
+    "day": "2026-10-24",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 59
+  },
+  {
+    "day": "2026-10-25",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 120
+  },
+  {
+    "day": "2026-10-25",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 73
+  },
+  {
+    "day": "2026-10-26",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 82
+  },
+  {
+    "day": "2026-10-26",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 50
+  },
+  {
+    "day": "2026-10-26",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "500",
+    "count": 1
+  },
+  {
+    "day": "2026-10-27",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 60
+  },
+  {
+    "day": "2026-10-27",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 32
+  },
+  {
+    "day": "2026-10-27",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 22
+  },
+  {
+    "day": "2026-10-27",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 24
+  },
+  {
+    "day": "2026-10-27",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 586
+  },
+  {
+    "day": "2026-10-27",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 108
+  },
+  {
+    "day": "2026-10-28",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 81
+  },
+  {
+    "day": "2026-10-28",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 54
+  },
+  {
+    "day": "2026-10-28",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.Details.Http",
+    "response_code": "200",
+    "count": 5
+  },
+  {
+    "day": "2026-10-28",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.GetPhoto.Http",
+    "response_code": "302",
+    "count": 11
+  },
+  {
+    "day": "2026-10-28",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 2540
+  },
+  {
+    "day": "2026-10-28",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 67
+  },
+  {
+    "day": "2026-10-29",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.GetPlace",
+    "response_code": "200",
+    "count": 94
+  },
+  {
+    "day": "2026-10-29",
+    "service": "places.googleapis.com",
+    "method": "google.maps.places.v1.Places.SearchNearby",
+    "response_code": "200",
+    "count": 51
+  },
+  {
+    "day": "2026-10-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "200",
+    "count": 5893
+  },
+  {
+    "day": "2026-10-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "404",
+    "count": 718
+  },
+  {
+    "day": "2026-10-29",
+    "service": "places-backend.googleapis.com",
+    "method": "google.places.TextSearch.Http",
+    "response_code": "500",
+    "count": 1
+  }
+]

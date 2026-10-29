@@ -1,0 +1,171 @@
+[
+  {
+    "timestamp": "2026-10-29T00:11:00.475959Z",
+    "method": "google.longrunning.Operations.GetOperation",
+    "service": "serviceusage.googleapis.com",
+    "resource": "projects/30721627721/operations/acat.p17-30721627721-0f85dafb-c94a-4168-b775-53867b21f264",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": null
+  },
+  {
+    "timestamp": "2026-10-29T00:10:58.540399487Z",
+    "method": "google.api.serviceusage.v1.ServiceUsage.DisableService",
+    "service": "serviceusage.googleapis.com",
+    "resource": "projects/bdc-website-2/services/places-backend.googleapis.com",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "name": "projects/bdc-website-2/services/places-backend.googleapis.com",
+      "@type": "type.googleapis.com/google.api.serviceusage.v1.DisableServiceRequest"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:57.928082Z",
+    "method": "google.api.serviceusage.v1.ServiceUsage.DisableService",
+    "service": "serviceusage.googleapis.com",
+    "resource": "projects/bdc-website-2/services/places-backend.googleapis.com",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "name": "projects/bdc-website-2/services/places-backend.googleapis.com",
+      "@type": "type.googleapis.com/google.api.serviceusage.v1.DisableServiceRequest"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:57.540159Z",
+    "method": "google.longrunning.Operations.GetOperation",
+    "service": "serviceusage.googleapis.com",
+    "resource": "projects/30721627721/operations/acat.p17-30721627721-a07ef6f9-e2b6-4087-b2f2-4ec936378429",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": null
+  },
+  {
+    "timestamp": "2026-10-29T00:10:56.018629894Z",
+    "method": "google.api.serviceusage.v1.ServiceUsage.DisableService",
+    "service": "serviceusage.googleapis.com",
+    "resource": "projects/bdc-website-2/services/places.googleapis.com",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.serviceusage.v1.DisableServiceRequest",
+      "name": "projects/bdc-website-2/services/places.googleapis.com"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:54.900985Z",
+    "method": "google.api.serviceusage.v1.ServiceUsage.DisableService",
+    "service": "serviceusage.googleapis.com",
+    "resource": "projects/bdc-website-2/services/places.googleapis.com",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.serviceusage.v1.DisableServiceRequest",
+      "name": "projects/bdc-website-2/services/places.googleapis.com"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:54.428495Z",
+    "method": "google.longrunning.Operations.GetOperation",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/operations/akmf.p10-30721627721-d3cc5e7f-2881-42cb-8232-5fa6ed2f5638",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": null
+  },
+  {
+    "timestamp": "2026-10-29T00:10:52.828612491Z",
+    "method": "google.api.apikeys.v2.ApiKeys.UpdateKey",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/locations/global/keys/6c499588-0f32-4b2c-b242-cbc3391fbbe9",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.apikeys.v2.UpdateKeyRequest",
+      "key": "[redacted]",
+      "updateMask": "restrictions"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:51.827568Z",
+    "method": "google.api.apikeys.v2.ApiKeys.UpdateKey",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/locations/global/keys/6c499588-0f32-4b2c-b242-cbc3391fbbe9",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.apikeys.v2.UpdateKeyRequest",
+      "key": "[redacted]",
+      "updateMask": "restrictions"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:51.387493Z",
+    "method": "google.longrunning.Operations.GetOperation",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/operations/akmf.p10-30721627721-0ec64204-d1e8-46c8-aed7-2c00e3aa7511",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": null
+  },
+  {
+    "timestamp": "2026-10-29T00:10:49.992171870Z",
+    "method": "google.api.apikeys.v2.ApiKeys.UpdateKey",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/locations/global/keys/6808225b-64be-4f04-bacc-2269f606ff49",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "updateMask": "restrictions",
+      "@type": "type.googleapis.com/google.api.apikeys.v2.UpdateKeyRequest",
+      "key": "[redacted]"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:48.744055Z",
+    "method": "google.api.apikeys.v2.ApiKeys.UpdateKey",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/locations/global/keys/6808225b-64be-4f04-bacc-2269f606ff49",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.apikeys.v2.UpdateKeyRequest",
+      "updateMask": "restrictions",
+      "key": "[redacted]"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:48.311752004Z",
+    "method": "google.api.apikeys.v2.ApiKeys.DeleteKey",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/locations/global/keys/ecdb1de9-4a88-4933-a2ea-827064bdacf4",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.apikeys.v2.DeleteKeyRequest",
+      "name": "projects/30721627721/locations/global/keys/ecdb1de9-4a88-4933-a2ea-827064bdacf4"
+    }
+  },
+  {
+    "timestamp": "2026-10-29T00:10:48.302725Z",
+    "method": "google.longrunning.Operations.GetOperation",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/operations/akmf.p12-30721627721-c2cc5939-4c49-4fa8-857a-c470415bf2b8",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": null
+  },
+  {
+    "timestamp": "2026-10-29T00:10:45.658528Z",
+    "method": "google.api.apikeys.v2.ApiKeys.DeleteKey",
+    "service": "apikeys.googleapis.com",
+    "resource": "projects/30721627721/locations/global/keys/ecdb1de9-4a88-4933-a2ea-827064bdacf4",
+    "principal": "chamberlain.bennett@gmail.com",
+    "status": null,
+    "request": {
+      "@type": "type.googleapis.com/google.api.apikeys.v2.DeleteKeyRequest",
+      "name": "projects/30721627721/locations/global/keys/ecdb1de9-4a88-4933-a2ea-827064bdacf4"
+    }
+  }
+]
