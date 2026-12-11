@@ -43,6 +43,17 @@ export const projects: Project[] = [
     projectBg: storageImage("/images/projects/webbed-feet.png"),
   },
   {
+    id: 20,
+    name: "Blake Chamberlain",
+    description:
+      "Art portfolio for Blake Chamberlain. Paint, print, pencil, and photo, with a scroll-morph brand lockup and full-screen lightbox galleries.",
+    image: storageImage("/images/projects/blake-chamberlain.png"),
+    link: "https://blakechamberla.in",
+    github: "https://github.com/bennettchamberlain/blakechamberla.in",
+    status: "live",
+    projectBg: storageImage("/images/projects/blake-chamberlain.png"),
+  },
+  {
     id: 14,
     name: "Companion Intelligence",
     description:
