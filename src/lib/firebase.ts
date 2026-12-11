@@ -15,9 +15,6 @@ const firebaseConfig = {
 export const firebaseApp = getApps()[0] ?? initializeApp(firebaseConfig);
 export const storage = getStorage(firebaseApp);
 
-const bucket = firebaseConfig.storageBucket;
-
 export function storageImage(publicPath: string) {
-  const objectPath = `next-site${publicPath.startsWith("/") ? publicPath : `/${publicPath}`}`;
-  return `https://firebasestorage.googleapis.com/v0/b/${bucket}/o/${encodeURIComponent(objectPath)}?alt=media`;
+  return publicPath.startsWith("/") ? publicPath : `/${publicPath}`;
 }
