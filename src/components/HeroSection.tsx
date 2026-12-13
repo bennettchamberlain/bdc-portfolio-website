@@ -49,11 +49,11 @@ function HeroLinks() {
 const HeroSection = () => {
   return (
     <div className="bg-white pt-24 md:px-[2%] md:pt-28">
-      <div className="flex justify-end px-4 pt-3 sm:px-6 md:ml-4 md:px-0 md:pt-4">
+      <div className="flex justify-end px-4 pt-1 sm:px-6 md:ml-4 md:px-0 md:pt-1">
         <HeroLinks />
       </div>
-      <div className="px-4 pt-2 sm:px-6 sm:pt-4 md:ml-4 md:px-0 md:pt-6">
-        <div className="mb-10 flex flex-col items-start justify-center pt-6 text-black sm:mt-10 md:mb-16 md:pt-0">
+      <div className="px-4 pt-1 sm:px-6 md:ml-4 md:px-0 md:pt-2">
+        <div className="mb-10 flex flex-col items-start justify-center pt-3 text-black sm:mt-4 md:mb-16 md:pt-0">
           <div className="flex w-full flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
             <div className="min-w-0 w-full lg:max-w-3xl lg:flex-1">
               <h1 className="font-display text-4xl leading-[0.95] tracking-tight sm:text-6xl md:text-7xl lg:text-8xl xl:text-[110px]">
