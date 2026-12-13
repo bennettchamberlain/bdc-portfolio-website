@@ -62,15 +62,9 @@ const ProjectCard = ({
             </div>
           </div>
 
-          <p className="font-body mb-4 flex-1 px-1 text-sm text-neutral-600 md:text-base">
+          <p className="font-body mb-2 flex-1 px-1 text-sm text-neutral-600 md:text-base">
             {description}
           </p>
-
-          <div className="mt-auto px-1">
-            <div className="font-body text-sm text-black underline">
-              Read more →
-            </div>
-          </div>
         </div>
       </div>
     </Link>

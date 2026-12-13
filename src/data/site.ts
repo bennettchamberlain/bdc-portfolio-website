@@ -37,7 +37,7 @@ Every project below has a short write-up, and the links are inside the writing. 
 export const experience = [
   {
     company: "Companion Intelligence",
-    role: "Co-founder",
+    role: "Senior Software Engineer",
     duration: "Jun 2025 — Dec 2025, Jun 2026 — Nov 2026",
     location: "Los Angeles",
     initials: "CI",

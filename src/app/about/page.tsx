@@ -15,7 +15,7 @@ export default function AboutPage() {
       <Container>
         <Navbar />
         <div className="pt-24 md:pt-28">
-          <SectionHeading title="Experience" />
+          <SectionHeading title="Experience" rule={false} />
           <ExperienceSection />
         </div>
       </Container>
