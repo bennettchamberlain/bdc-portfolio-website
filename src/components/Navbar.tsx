@@ -14,9 +14,15 @@ const Navbar: React.FC = () => {
   const go = (href: string) => {
     setIsMenuOpen(false);
     if (href.startsWith("#")) {
-      document
-        .querySelector(`[data-section-label="${href.slice(1)}"]`)
-        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+      const label = href.slice(1);
+      const section = document.querySelector(
+        `[data-section-label="${CSS.escape(label)}"]`,
+      );
+      if (section) {
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      router.push(`/#${encodeURIComponent(label)}`);
       return;
     }
     router.push(href);
@@ -54,7 +60,7 @@ const Navbar: React.FC = () => {
               </ButtonBox>
               <ButtonBox
                 className="font-body h-10 min-w-[88px] px-3 text-sm lg:h-[46px] lg:min-w-[110px] lg:px-4 lg:text-base"
-                onClick={() => go("#About section")}
+                onClick={() => go("/about")}
               >
                 About
               </ButtonBox>
@@ -99,7 +105,7 @@ const Navbar: React.FC = () => {
             <div className="space-y-1 pt-3">
               {[
                 ["Projects", "/projectspage"],
-                ["About", "#About section"],
+                ["About", "/about"],
                 ["Contact", "#Contact section"],
               ].map(([label, href]) => (
                 <ButtonBox

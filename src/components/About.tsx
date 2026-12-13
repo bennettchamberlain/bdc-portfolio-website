@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { about, site, skillGroups } from "@/data/site";
+import RingButton from "./RingButton";
 
 const About = () => {
   return (
@@ -62,6 +63,10 @@ const About = () => {
               </ul>
             </div>
           ))}
+        </div>
+
+        <div className="mt-10 flex justify-center pb-2">
+          <RingButton href="/about" text="Experience" size="lg" className="uppercase" />
         </div>
       </div>
     </section>

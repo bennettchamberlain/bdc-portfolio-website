@@ -2,7 +2,6 @@
 
 import React, { createContext, useContext, useState } from "react";
 import LoadingScreen from "@/components/LoadingScreen";
-import Taskbar from "@/components/Taskbar/Taskbar";
 
 type InitialLoadShellProps = {
   children: React.ReactNode;
@@ -27,7 +26,6 @@ const InitialLoadShell = ({ children }: InitialLoadShellProps) => {
       <div className="bg-white">
         {loading && <LoadingScreen onFinish={handleLoadingFinish} />}
         {children}
-        {!loading && <Taskbar />}
       </div>
     </SplashReadyContext.Provider>
   );

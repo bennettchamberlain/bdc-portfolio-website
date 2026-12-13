@@ -12,6 +12,7 @@ type ButtonBoxProps = {
   target?: string;
   rel?: string;
   type?: "button" | "submit";
+  "aria-label"?: string;
 };
 
 const fillClass =
@@ -29,6 +30,7 @@ export default function ButtonBox({
   target,
   rel,
   type = "button",
+  "aria-label": ariaLabel,
 }: ButtonBoxProps) {
   const classes = cn(
     "button-box group/btn relative inline-flex items-center justify-center overflow-hidden bg-white",
@@ -47,20 +49,20 @@ export default function ButtonBox({
     const external = href.startsWith("http") || href.startsWith("mailto:");
     if (external) {
       return (
-        <a href={href} target={target} rel={rel} className={classes}>
+        <a href={href} target={target} rel={rel} aria-label={ariaLabel} className={classes}>
           {inner}
         </a>
       );
     }
     return (
-      <Link href={href} target={target} rel={rel} className={classes}>
+      <Link href={href} target={target} rel={rel} aria-label={ariaLabel} className={classes}>
         {inner}
       </Link>
     );
   }
 
   return (
-    <button type={type} onClick={onClick} className={classes}>
+    <button type={type} onClick={onClick} aria-label={ariaLabel} className={classes}>
       {inner}
     </button>
   );

@@ -34,8 +34,11 @@ function TooltipContent({
   className,
   sideOffset = 8,
   children,
+  arrowClassName,
   ...props
-}: React.ComponentProps<typeof TooltipPrimitive.Content>) {
+}: React.ComponentProps<typeof TooltipPrimitive.Content> & {
+  arrowClassName?: string
+}) {
   return (
     <TooltipPrimitive.Portal>
       <TooltipPrimitive.Content
@@ -48,7 +51,11 @@ function TooltipContent({
         {...props}
       >
         {children}
-        <TooltipPrimitive.Arrow width={10} height={4} className="fill-[#fafafa]" />
+        <TooltipPrimitive.Arrow
+          width={10}
+          height={4}
+          className={arrowClassName ?? "fill-[#fafafa]"}
+        />
       </TooltipPrimitive.Content>
     </TooltipPrimitive.Portal>
   )
