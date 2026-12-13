@@ -17,7 +17,7 @@ const columns: FootColumn[] = [
   },
   {
     title: "Work",
-    links: [{ text: "Projects", href: "/projectspage" }],
+    links: [{ text: "Projects", href: "/projects" }],
   },
   {
     title: "Colophon",

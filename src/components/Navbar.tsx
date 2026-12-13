@@ -54,7 +54,7 @@ const Navbar: React.FC = () => {
             <div className="hidden items-center gap-2 md:flex">
               <ButtonBox
                 className="font-body h-10 min-w-[88px] px-3 text-sm lg:h-[46px] lg:min-w-[110px] lg:px-4 lg:text-base"
-                onClick={() => go("/projectspage")}
+                onClick={() => go("/projects")}
               >
                 Projects
               </ButtonBox>
@@ -104,7 +104,7 @@ const Navbar: React.FC = () => {
           <div className="border-t-8 border-black px-4 pb-4">
             <div className="space-y-1 pt-3">
               {[
-                ["Projects", "/projectspage"],
+                ["Projects", "/projects"],
                 ["About", "/about"],
                 ["Contact", "#Contact section"],
               ].map(([label, href]) => (

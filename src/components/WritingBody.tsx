@@ -11,8 +11,14 @@ function inline(text: string) {
     }
     const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if (link) {
+      const isInternal = link[2].startsWith("/");
       return (
-        <a key={index} href={link[2]} className="underline" target="_blank" rel="noopener noreferrer">
+        <a
+          key={index}
+          href={link[2]}
+          className="underline"
+          {...(!isInternal && { target: "_blank", rel: "noopener noreferrer" })}
+        >
           {link[1]}
         </a>
       );
@@ -21,10 +27,16 @@ function inline(text: string) {
   });
 }
 
-const WritingBody = ({ body }: { body: string }) => {
+const WritingBody = ({
+  body,
+  className = "font-body space-y-5 text-base leading-relaxed text-neutral-800 md:text-lg",
+}: {
+  body: string;
+  className?: string;
+}) => {
   const blocks = body.split(/\n{2,}/);
   return (
-    <div className="font-body space-y-5 text-base leading-relaxed text-neutral-800 md:text-lg">
+    <div className={className}>
       {blocks.map((block, index) => {
         const image = block.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
         if (image) {

@@ -19,10 +19,17 @@ export const site = {
 };
 
 export const about = {
-  intro:
-    "I'm a software engineer, systems architect, and project manager. I build software that looks finished and actually ships.",
+  intro: `I was born in Denver, and since then I've lived in New Jersey, Manhattan, San Francisco, Westchester, and Blacksburg, Virginia, where I studied applied economics at Virginia Tech and added a computer science minor.
+
+I build software, and the work has taken me to some odd rooms. I wrote the ticketing for a museum on Rodeo Drive, then the iPad app for its gift shop, which is a joke [Banksy's documentary about the museum's owner](https://en.wikipedia.org/wiki/Exit_Through_the_Gift_Shop) already made. I spent 90 days living in a hotel where robots ride the only elevator and shipped the software that keeps them out of the guests' way. I put 127 Belgian prison films into a catalog. I'm the CEO of StudioTimes, a booking marketplace for recording studios, and I built memory software for Companion Intelligence, so your stuff lives on a computer you own.
+
+This is, by my count, the fifth repo that has tried to be my personal website. The earlier ones were Flutter. I still like Flutter.
+
+Outside the code: pool, surfing, poker, guitar, skiing, and French, in an order of skill I'm not going to disclose.
+
+Every project below has a short write-up, and the links are inside the writing. If you'd rather talk, the Book a Meeting button is right up there.`,
   location:
-    "I'm a passionate technologist. I care about being the best person I can be, and about making the world a better place.",
+    "Born in Denver. I've lived in New Jersey, Manhattan, San Francisco, Westchester, and Blacksburg.",
   philosophy:
     "Find what you love that fuels your vision. Iterate, improve, repeat, and make time to enjoy life.",
 };
@@ -30,51 +37,39 @@ export const about = {
 export const experience = [
   {
     company: "Companion Intelligence",
-    role: "Full Stack Engineer / Client Engineer",
-    duration: "June 2025 — Present",
+    role: "Co-founder",
+    duration: "Jun 2025 — Dec 2025, Jun 2026 — Nov 2026",
     location: "Los Angeles",
     initials: "CI",
     points: [
-      "Started the company and grew it past $2M. The ecosystem is an operating system, a digital-memory platform, an agent harness, and the Hub.",
-      "The Hub is the private server. Its store downloads apps and runs them on your own machine.",
+      "Started the company. The ecosystem is an operating system, a digital-memory platform, an agent harness, and the Hub.",
+      "The Hub is the private server. Its store downloads apps and runs them on your own machine. Live in production.",
     ],
     skills: ["Local AI", "Tauri", "Docker"],
   },
   {
     company: "Lita Hotels",
     role: "Systems Engineer",
-    duration: "2025 — Present",
+    duration: "Dec 2025 — Jun 2026",
     location: "Los Angeles",
     initials: "LH",
     points: [
-      "Lived on site for 90 days and shipped the robotics stack. Four robot types and the building's only elevator, on a multi-floor map.",
+      "Lived on site for 90 days and shipped the robotics stack. Four robot types and the building's only elevator, on a multi-floor map. Live in production.",
       "Reverse-engineered the elevator protocol so robots can call it, ride it, and get off without trapping a guest.",
     ],
     skills: ["Robotics", "UDP", "Python"],
   },
   {
     company: "StudioTimes",
-    role: "Founder",
-    duration: "Feb 2024 — May 2025",
+    role: "Founder & CEO",
+    duration: "Feb 2024 — Present",
     location: "Los Angeles",
     initials: "ST",
     points: [
-      "Founded the marketplace that books recording studios, then carried it through an exit.",
-      "Artists in all 50 states. Marketplace payments in 150+ countries. Hundreds of studios and thousands of sessions.",
+      "Founded the marketplace that books recording studios, and still run it as CEO.",
+      "Hundreds of studios and thousands of sessions booked through the product.",
     ],
     skills: ["Next.js", "Payments", "CI/CD"],
-  },
-  {
-    company: "Solwey Consulting",
-    role: "Software Engineer, part-time",
-    duration: "Dec 2020 — May 2024",
-    location: "San Francisco",
-    initials: "SO",
-    points: [
-      "Built Shopify stores for Transcend Collective, Baked Cravings, Roberi & Fraud, and Xavvi, then headless storefronts on Next.js.",
-      "Shipped WordPress sites, led a team of 8, and connected Salesforce and NetSuite for the William James Association's fundraising and grants.",
-    ],
-    skills: ["Shopify", "WordPress", "Next.js"],
   },
   {
     company: "Mr Brainwash Art Museum",
@@ -83,8 +78,8 @@ export const experience = [
     location: "Beverly Hills",
     initials: "MB",
     points: [
-      "Worked for Thierry Guetta, the pop artist and Oscar nominee known as Mr. Brainwash.",
-      "Led three engineers on museum ticketing. 80,000+ tickets and $2M+ in ticket revenue.",
+      "Worked for Thierry Guetta, the pop artist known as Mr. Brainwash.",
+      "Led three engineers on museum ticketing. More than 250,000 tickets issued while I was there.",
       "Shipped QR tickets, a door scanner, the gift-shop iPad, and Mr. Brainwash Paints.",
     ],
     skills: ["Flutter", "iOS", "Python", "AWS"],
@@ -161,7 +156,7 @@ export const experience = [
 
 export const education = {
   school: "Virginia Tech",
-  degree: "Bachelor's in Computer Science, Minor in Economics",
+  degree: "Bachelor's in Applied Economics, Minor in Computer Science",
   duration: "Aug 2016 — May 2020",
   location: "Blacksburg",
 };
@@ -222,14 +217,47 @@ export const skillGroups = [
       "Docker",
       "Kubernetes",
       "GitHub Actions",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "VPC",
-      "IAM",
-      "Load balancing",
-      "DNS",
+      "GCP VPC",
+      "Shared VPC",
+      "Cloud NAT",
+      "Private Service Connect",
+      "Cloud Load Balancing",
+      "Cloud Armor",
+      "Cloud DNS",
+      "GKE",
+      "Cloud Run",
+      "Cloud Build",
+      "Artifact Registry",
+      "IAM conditions",
+      "Pub/Sub",
+      "AWS VPC",
+      "AWS IAM",
+      "KMS",
+      "ALB",
+      "Route 53",
+      "CloudFront",
+      "ECS",
+      "EKS",
+      "Lambda",
+      "S3",
+      "RDS",
+      "Systems Manager",
+      "App Runner",
+      "Entra ID",
+      "Azure Virtual Networks",
+      "Private Link",
+      "Application Gateway",
+      "Front Door",
+      "AKS",
+      "Container Apps",
+      "Key Vault",
+      "Azure DNS",
       "PostgreSQL",
+      "Supabase",
+      "Firebase",
+      "Vercel",
+      "Sanity",
+      "Shopify",
     ],
   },
   {
@@ -250,12 +278,30 @@ export const skillGroups = [
   {
     title: "Networking",
     note: "CSI from WiFi, turned into a picture of the room. Fiber cabinets in San Diego with my dad: latency, and how hard the line can be pushed.",
-    items: ["TCP/IP", "DNS", "TLS", "HTTP", "Wi-Fi", "Routing", "Firewalls", "Latency"],
+    items: [
+      "CSI frames",
+      "OFDM",
+      "FFT",
+      "Doppler",
+      "Fresnel zones",
+      "Latency budgets",
+      "Propagation delay",
+      "Queueing",
+      "Max load",
+    ],
   },
   {
     title: "Hardware",
     note: "Radios, robots, and the cabinets that carry the light.",
-    items: ["Robotics", "Embedded Linux", "Sensors", "Radios", "Serial protocols", "Edge devices"],
+    items: [
+      "Fiber cabinets",
+      "Link budget",
+      "Splices",
+      "WiFi radios",
+      "Robot integration",
+      "Elevator protocols",
+      "State machines",
+    ],
   },
   {
     title: "Models and training",

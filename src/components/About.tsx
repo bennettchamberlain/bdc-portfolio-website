@@ -1,18 +1,17 @@
 import { ArrowUpRight } from "lucide-react";
 import { about, site, skillGroups } from "@/data/site";
 import RingButton from "./RingButton";
+import WritingBody from "./WritingBody";
 
 const About = () => {
   return (
     <section className="bg-white text-black">
       <div className="px-[3%] py-10 md:py-15">
         <div className="bdc-frame p-6 md:p-10">
-          <p className="font-body mb-4 text-base leading-relaxed text-neutral-700 sm:text-lg md:text-xl">
-            {about.intro}
-          </p>
-          <p className="font-body mb-4 text-base leading-relaxed text-neutral-700 sm:text-lg md:text-xl">
-            {about.location}
-          </p>
+          <WritingBody
+            body={about.intro}
+            className="font-body mb-6 space-y-4 text-base leading-relaxed text-neutral-700 sm:text-lg md:text-xl"
+          />
           <p className="font-body mb-6 text-base leading-relaxed text-neutral-700 sm:text-lg md:text-xl">
             {about.philosophy}
           </p>
